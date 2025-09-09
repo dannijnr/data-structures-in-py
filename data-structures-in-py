@@ -1,0 +1,44 @@
+# Lists in Python
+print("\n--- Shopping List ---")
+
+def shopping_list():
+    # start
+    items = ["apple", "banana", "carrot", "milk", "bread"]
+    return items
+    # stop
+
+items = shopping_list()
+print(f"Initial Shopping List: {items}")
+
+# Add and remove items
+items.append("egg")  # Add item to the list
+items.remove("banana")  # Remove item from the list
+print(f"Updated Shopping List: {items}")
+
+
+# Tuples in Python
+print("\n--- Point Coordinates ---")
+
+point1 = (2, 3)
+point2 = (5, 7)
+point3 = (1, 9)
+
+print(f"Point 1: {point1}")
+print(f"Point 2: {point2}")
+print(f"Point 3: {point3}")
+
+
+# Dictionaries in Python
+print("\n--- Phone Numbers Dictionary ---")
+numbers = {
+    'john': '555-555-555',
+    'dan': '333-333-333',
+    'alex': '1234-567-905',
+    'james': ['111-222-333', '920-987-764']
+}
+
+numbers.pop('alex')
+
+print(numbers.get('phone', 'Not avail'))
+
+print(numbers)
